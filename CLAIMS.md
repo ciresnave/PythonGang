@@ -12,5 +12,7 @@ PythonGang has no code and no tests, so each claim is checked by a command, not 
 | "CI checks only that the two `.rst` documents render." | `.github/workflows/ci.yml` has one job, `documents`, whose only run step renders `requirements.rst` and `ChatServer/ProjectManagementPlan/README.rst` with `rst2html --halt=warning` |
 | both documents render | `uvx --from docutils==0.23.2 rst2html --halt=warning <file> out.html` exits 0 for both; a file with an unknown directive exits 1 (positive control) |
 | MIT, see LICENSE | `LICENSE` exists and its first line is `MIT License` |
+| "Planning notes from 2017 for a chat server and client" | not testable by a command: a statement about authorship and date. a commit date is not the writing date, so it is left as the author's statement |
+| "Storage for ideas for an educational Python programmers' group"; "notes, not a maintained project" | not testable: statements of purpose and status |
 
-Untested by command: that the diagrams are current relative to `requirements.rst` (not claimed).
+Not testable (named reasons above): 2 rows. Untested by command: that the diagrams are current relative to `requirements.rst` (not claimed).
